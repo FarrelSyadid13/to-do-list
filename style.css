@@ -117,3 +117,6 @@ li.completed .task-text {
 .count{
     color: #654D3E;
 }
+input[type="checkbox"] { 
+accent-color: #654D3E; }
+
